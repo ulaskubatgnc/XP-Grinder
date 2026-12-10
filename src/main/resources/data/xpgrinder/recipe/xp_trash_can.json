@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IEI",
+    "ICI",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "E": "minecraft:emerald",
+    "C": "minecraft:cauldron"
+  },
+  "result": {
+    "id": "xpgrinder:xp_trash_can",
+    "count": 1
+  }
+}

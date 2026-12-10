@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "all": "xpgrinder:block/xp_grinder_items",
+    "particle": "xpgrinder:block/xp_grinder_items"
+  },
+  "elements": [
+    {
+      "name": "govde",
+      "from": [2, 0, 2],
+      "to": [14, 12, 14],
+      "faces": {
+        "north": { "uv": [1.5, 2, 6.5, 7.5], "texture": "#all" },
+        "east":  { "uv": [1.5, 2, 6.5, 7.5], "texture": "#all" },
+        "south": { "uv": [1.5, 2, 6.5, 7.5], "texture": "#all" },
+        "west":  { "uv": [1.5, 2, 6.5, 7.5], "texture": "#all" },
+        "up":    { "uv": [8, 0, 16, 8], "texture": "#all" },
+        "down":  { "uv": [9.5, 9.5, 14.5, 14.5], "texture": "#all" }
+      }
+    },
+    {
+      "name": "kapak",
+      "from": [1, 12, 1],
+      "to": [15, 14, 15],
+      "faces": {
+        "north": { "uv": [1, 1, 7, 2], "texture": "#all" },
+        "east":  { "uv": [1, 1, 7, 2], "texture": "#all" },
+        "south": { "uv": [1, 1, 7, 2], "texture": "#all" },
+        "west":  { "uv": [1, 1, 7, 2], "texture": "#all" },
+        "up":    { "uv": [1, 9, 7, 15], "texture": "#all" },
+        "down":  { "uv": [8, 0, 16, 8], "texture": "#all" }
+      }
+    },
+    {
+      "name": "tutacak",
+      "from": [6, 14, 7],
+      "to": [10, 15.5, 9],
+      "faces": {
+        "north": { "uv": [8, 0, 12, 2], "texture": "#all" },
+        "east":  { "uv": [8, 0, 10, 2], "texture": "#all" },
+        "south": { "uv": [8, 0, 12, 2], "texture": "#all" },
+        "west":  { "uv": [8, 0, 10, 2], "texture": "#all" },
+        "up":    { "uv": [8, 0, 12, 2], "texture": "#all" },
+        "down":  { "uv": [8, 0, 12, 2], "texture": "#all" }
+      }
+    }
+  ]
+}
